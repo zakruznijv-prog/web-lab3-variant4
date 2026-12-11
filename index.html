@@ -1,42 +1,181 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <title>Stray Kids - Головна</title>
-    <link rel="stylesheet" href="mystyle.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Варіант 4 — Реєстрація нового користувача</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background:
+        linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.45)),
+        url("./bg.jpg") center / cover no-repeat fixed;
+      margin: 0;
+      padding: 40px 16px;
+      min-height: 100vh;
+      color: #1f2937;
+    }
+
+    .form-card {
+      max-width: 500px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      border-radius: 10px;
+      padding: 28px 32px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      color: #111827;
+    }
+
+    p.subtitle {
+      margin: 0 0 22px;
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #1f2937;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="date"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 14px;
+      background: #ffffff;
+      color: #111827;
+    }
+
+    input:focus,
+    select:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 18px 0;
+      font-size: 14px;
+    }
+
+    .checkbox-group input {
+      width: auto;
+      margin: 0;
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button[type="submit"]:hover {
+      background: #1d4ed8;
+    }
+
+    .result {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background: #ecfdf5;
+      border: 1px solid #10b981;
+      color: #065f46;
+      font-size: 14px;
+      display: none;
+    }
+  </style>
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="index.html">Головна</a>
-            <a href="members.html">Учасники</a>
-            <a href="album.html">Альбом "This and That"</a>
-        </nav>
-    </header>
+  <main class="form-card">
+    <h1>Реєстрація нового користувача</h1>
+    <p class="subtitle">Лабораторна робота №3 — Варіант 4</p>
 
-    <div class="container">
-        <h1>Феномен Stray Kids</h1>
-        <img src="skz-group.jpg" alt="Stray Kids" class="main-img">
-        
-        <p><strong>Stray Kids (스트레이 키즈)</strong> — це південнокорейський бойзбенд, сформований компанією JYP Entertainment у 2017 році. Гурт офіційно дебютував 25 березня 2018 року. Їхня назва символізує бажання вирватися з традиційних шаблонів та знайти власний, унікальний шлях у музиці.</p>
-        
-        <p>Унікальність Stray Kids полягає в тому, що вони є <strong>self-producing гуртом</strong>. Внутрішня продюсерська команда <em>3RACHA</em> бере безпосередню участь у написанні текстів, створенні мелодій та аранжуванні майже кожної пісні. Вони власноруч створюють концепції для своїх релізів, що дозволяє їм залишатися максимально щирими зі своїми фанатами (STAY).</p>
+    <form id="registerForm">
+      <div class="form-group">
+        <label for="fullname">Прізвище та ім’я</label>
+        <input type="text" id="fullname" name="fullname" required placeholder="Наприклад, Закружний Віталій">
+      </div>
 
-        <p>Їхня дискографія поєднує безліч жанрів: від жорсткого хіп-хопу та EDM до проникливих балад. Цей фірмовий стиль часто називають "Mala Taste" (гострий смак), оскільки їхня музика залишає сильне і яскраве враження. Окрім потужної хореографії, гурт відомий своїми текстами, які порушують важливі теми: пошук ідентичності, подолання страхів та соціальний тиск.</p>
-        
-        <!-- Новий блок з популярними треками -->
-        <div class="popular-tracks">
-            <h2>🔥 Найпопулярніші треки</h2>
-            <ul>
-                <li><span>God's Menu (神메뉴)</span></li>
-                <li><span>Back Door</span></li>
-                <li><span>MANIAC</span></li>
-                <li><span>Thunderous (소리꾼)</span></li>
-                <li><span>S-Class (특)</span></li>
-                <li><span>LALALALA (락)</span></li>
-                <li><span>Chk Chk Boom</span></li>
-            </ul>
-        </div>
-    </div>
+      <div class="form-group">
+        <label for="email">Електронна пошта</label>
+        <input type="email" id="email" name="email" required placeholder="student@example.com">
+      </div>
+
+      <div class="form-group">
+        <label for="birthdate">Дата народження</label>
+        <input type="date" id="birthdate" name="birthdate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="role">Роль</label>
+        <select id="role" name="role">
+          <option value="student">Студент</option>
+          <option value="teacher">Викладач</option>
+          <option value="guest">Гість</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="password" required minlength="6" placeholder="Мінімум 6 символів">
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="agree" required>
+        <label for="agree" style="margin: 0; font-weight: 400;">Погоджуюсь з умовами реєстрації</label>
+      </div>
+
+      <button type="submit">Зареєструватися</button>
+    </form>
+
+    <div class="result" id="resultBox"></div>
+  </main>
+
+  <script>
+    const form = document.getElementById("registerForm");
+    const resultBox = document.getElementById("resultBox");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = document.getElementById("fullname").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const role = document.getElementById("role").selectedOptions[0].text;
+
+      resultBox.style.display = "block";
+      resultBox.textContent = `Користувача "${name}" (${email}, роль: ${role}) успішно зареєстровано.`;
+    });
+  </script>
 </body>
 </html>
