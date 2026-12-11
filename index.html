@@ -1,3 +1,4 @@
+TML
 <!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -11,9 +12,7 @@
 
     body {
       font-family: Arial, sans-serif;
-      background:
-        linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.45)),
-        url("./bg.jpg") center / cover no-repeat fixed;
+      background: #e5e7eb;
       margin: 0;
       padding: 40px 16px;
       min-height: 100vh;
@@ -23,12 +22,11 @@
     .form-card {
       max-width: 500px;
       margin: 0 auto;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(6px);
-      border: 1px solid rgba(255, 255, 255, 0.6);
+      background: #ffffff;
+      border: 1px solid #d1d5db;
       border-radius: 10px;
       padding: 28px 32px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
     }
 
     h1 {
@@ -115,6 +113,13 @@
       font-size: 14px;
       display: none;
     }
+
+    .bottom-photo {
+      display: block;
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
   </style>
 </head>
 <body>
@@ -161,6 +166,8 @@
     </form>
 
     <div class="result" id="resultBox"></div>
+
+    <img src="./bg.jpg" alt="Зображення" class="bottom-photo">
   </main>
 
   <script>
